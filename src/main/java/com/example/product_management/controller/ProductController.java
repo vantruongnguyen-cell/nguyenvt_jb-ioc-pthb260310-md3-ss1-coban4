@@ -8,12 +8,11 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/v1/products")
+@RequestMapping("/api/products") // <-- Sửa chỗ này từ /api/v1/products thành /api/products
 public class ProductController {
 
     private final ProductService productService;
 
-    // Áp dụng DI qua Constructor để tiêm ProductService vào đây
     public ProductController(ProductService productService) {
         this.productService = productService;
     }
